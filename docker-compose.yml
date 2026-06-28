@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  data_agent:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./warehouse.duckdb:/app/warehouse.duckdb
+    environment:
+      - API_KEY=${API_KEY}
